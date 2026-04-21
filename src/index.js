@@ -38,4 +38,4 @@ function countRate(myRate, enemyRate) {
     return Number(newRate.toFixed(1));
 }
 
-console.log(countRate(3, 15));
+console.log(countRate(42, 15));

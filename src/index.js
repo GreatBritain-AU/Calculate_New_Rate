@@ -10,14 +10,18 @@
 function countRate(myRate, enemyRate) {
     
     if(typeof myRate !== 'number' || typeof enemyRate !== 'number'){
-        console.log(NaN);
+       return console.log(NaN);
+    }
+
+    if(myRate < 0 || enemyRate < 0){
+        return console.log('Рейтинг не може бути менше 0.')
     }
        
     if(myRate === 0){
        return Number(enemyRate.toFixed(1));
     }
 
-    if(enemyRate == 0){
+    if(enemyRate === 0){
         return Number(myRate.toFixed(1));
     }
 
